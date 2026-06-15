@@ -1,0 +1,31 @@
+{
+  "name": "payment-server-migrations",
+  "version": "1.0.0",
+  "description": "Migration scripts for payment server data",
+  "main": "upload-csv.ts",
+  "scripts": {
+    "upload": "tsx upload-csv.ts",
+    "upload:dev": "tsx watch upload-csv.ts",
+    "migrate": "tsx migrate.ts",
+    "migrate:dev": "tsx watch migrate.ts"
+  },
+  "keywords": [
+    "migrations",
+    "postgresql",
+    "csv"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pg": "^8.11.3",
+    "csv-parser": "^3.0.0",
+    "dotenv": "^16.4.7",
+    "stripe": "^17.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.12.0",
+    "@types/pg": "^8.10.9",
+    "tsx": "^4.7.1",
+    "typescript": "^5.7.3"
+  }
+}
